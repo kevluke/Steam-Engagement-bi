@@ -1,0 +1,5 @@
+# Normalize line endings across platforms
+* text=auto
+
+# Exclude generated HTML exports from repository language statistics
+*.html linguist-generated=true
