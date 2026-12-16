@@ -1,0 +1,5 @@
+check_name,source_value,target_value,passed,audited_at_utc
+silver_to_gold_rows,611030.0,611030.0,true,2026-12-16T20:40:00.699164+00:00
+silver_to_gold_sum_avg,363253372.8,363253372.8,true,2026-12-16T20:40:00.699164+00:00
+silver_to_gold_sum_peak,730296071.0,730296071.0,true,2026-12-16T20:40:00.699164+00:00
+gold_fact_to_mart_sum_peak,730296071.0,730296071.0,true,2026-12-16T20:40:00.699164+00:00

@@ -1,0 +1,13 @@
+# Ignore all raw and generated data files (never commit large datasets to Git)
+*
+!.gitignore
+
+# Keep lightweight audit and provenance manifests tracked for portfolio reviewers
+!bronze/
+bronze/*
+!bronze/manifest.json
+
+!gold/
+gold/*
+!gold/data_quality_report.csv
+!gold/data_quality_report.md

@@ -1,0 +1,16 @@
+dataset,metric,row_count,dimension,pct_of_bronze,run_utc
+steamcharts,rows_in_bronze,612265,Audit Total,100.0,2026-12-16T20:39:53.095245+00:00
+steamcharts,rows_quarantined,1235,Quarantined,0.2,2026-12-16T20:39:53.095245+00:00
+steamcharts,duplicates_removed,0,Uniqueness,0.0,2026-12-16T20:39:53.095245+00:00
+steamcharts,rows_passed_silver,611030,Clean Output,99.8,2026-12-16T20:39:53.095245+00:00
+steamcharts,cleaned_dash_gain_to_null,6439,Flagged (Not Dropped),1.05,2026-12-16T20:39:53.095245+00:00
+steamcharts,failed_rule:positive_avg_players,1235,Validity (Active Floor),0.2,2026-12-16T20:39:53.095245+00:00
+steamcharts,failed_rule:positive_peak_players,1140,Validity (Active Floor),0.19,2026-12-16T20:39:53.095245+00:00
+games_catalog,rows_in_bronze,155369,Audit Total,100.0,2026-12-16T20:39:53.095245+00:00
+games_catalog,rows_quarantined,8157,Quarantined,5.25,2026-12-16T20:39:53.095245+00:00
+games_catalog,duplicates_removed,0,Uniqueness,0.0,2026-12-16T20:39:53.095245+00:00
+games_catalog,rows_passed_silver,147212,Clean Output,94.75,2026-12-16T20:39:53.095245+00:00
+games_catalog,flagged_missing_genre_imputed,305,Flagged (Not Dropped),0.2,2026-12-16T20:39:53.095245+00:00
+games_catalog,failed_rule:non_playtest_release,8145,Scope (Commercial Releases),5.24,2026-12-16T20:39:53.095245+00:00
+games_catalog,failed_rule:plausible_price,9,Accuracy (Outlier Cap <= $200),0.01,2026-12-16T20:39:53.095245+00:00
+games_catalog,failed_rule:name_present,3,Completeness,0.0,2026-12-16T20:39:53.095245+00:00

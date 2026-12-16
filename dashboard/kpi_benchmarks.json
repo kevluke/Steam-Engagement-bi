@@ -1,0 +1,89 @@
+{
+  "power_bi_reconciliation_kpis": {
+    "fact_rows": 611030,
+    "active_tracked_games": 6724,
+    "avg_concurrent_2025": 3549495.0,
+    "avg_concurrent_2024": 3550660.0,
+    "all_time_single_game_peak": 3236027,
+    "weighted_pos_review_pct": 87.29,
+    "catalog_matched_row_pct": 94.5
+  },
+  "top_10_games_2025": [
+    {
+      "game_name": "Counter-Strike 2",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 980688.0,
+      "max_peak_2025": 1818368
+    },
+    {
+      "game_name": "PUBG: BATTLEGROUNDS",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 308811.0,
+      "max_peak_2025": 1329605
+    },
+    {
+      "game_name": "Rust",
+      "primary_genre": "Action",
+      "price_tier": "Premium ($30-$59.99)",
+      "avg_concurrent_2025": 105570.0,
+      "max_peak_2025": 259646
+    },
+    {
+      "game_name": "Wallpaper Engine",
+      "primary_genre": "Casual",
+      "price_tier": "Budget ($0.01-$9.99)",
+      "avg_concurrent_2025": 81696.0,
+      "max_peak_2025": 143689
+    },
+    {
+      "game_name": "Grand Theft Auto V Legacy",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 79340.0,
+      "max_peak_2025": 211328
+    },
+    {
+      "game_name": "Stardew Valley",
+      "primary_genre": "Indie",
+      "price_tier": "Budget ($0.01-$9.99)",
+      "avg_concurrent_2025": 64906.0,
+      "max_peak_2025": 157704
+    },
+    {
+      "game_name": "Tom Clancy's Rainbow Six\u00ae Siege X",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 64161.0,
+      "max_peak_2025": 145490
+    },
+    {
+      "game_name": "War Thunder",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 56063.0,
+      "max_peak_2025": 107400
+    },
+    {
+      "game_name": "Warframe",
+      "primary_genre": "Action",
+      "price_tier": "Free-to-Play ($0)",
+      "avg_concurrent_2025": 47864.0,
+      "max_peak_2025": 117575
+    },
+    {
+      "game_name": "HELLDIVERS\u2122 2",
+      "primary_genre": "Action",
+      "price_tier": "Premium ($30-$59.99)",
+      "avg_concurrent_2025": 47425.0,
+      "max_peak_2025": 177327
+    }
+  ],
+  "charts_generated": [
+    "dashboard/previews/01_monthly_player_trend.png",
+    "dashboard/previews/02_players_by_price_tier.png",
+    "dashboard/previews/03_players_by_genre_group.png",
+    "dashboard/previews/04_post_launch_retention_curve.png"
+  ]
+}

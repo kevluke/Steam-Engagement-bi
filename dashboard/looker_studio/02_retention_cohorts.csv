@@ -1,0 +1,626 @@
+months_since_release,price_tier,price_tier_sort,genre_group,cohort_games,sum_avg_players,m0_baseline_avg_players,cell_retention_pct
+0,Free-to-Play ($0),1,Action & Shooters,84,66010.55,66010.55,100.0
+1,Free-to-Play ($0),1,Action & Shooters,92,83023.28,66010.55,125.77
+2,Free-to-Play ($0),1,Action & Shooters,88,55618.02,66010.55,84.26
+3,Free-to-Play ($0),1,Action & Shooters,90,47124.88,66010.55,71.39
+4,Free-to-Play ($0),1,Action & Shooters,88,41041.5,66010.55,62.17
+5,Free-to-Play ($0),1,Action & Shooters,88,39109.5,66010.55,59.25
+6,Free-to-Play ($0),1,Action & Shooters,91,37655.18,66010.55,57.04
+7,Free-to-Play ($0),1,Action & Shooters,88,37754.83,66010.55,57.2
+8,Free-to-Play ($0),1,Action & Shooters,89,35625.0,66010.55,53.97
+9,Free-to-Play ($0),1,Action & Shooters,86,33139.4,66010.55,50.2
+10,Free-to-Play ($0),1,Action & Shooters,87,32726.94,66010.55,49.58
+11,Free-to-Play ($0),1,Action & Shooters,86,32601.31,66010.55,49.39
+12,Free-to-Play ($0),1,Action & Shooters,84,29651.94,66010.55,44.92
+13,Free-to-Play ($0),1,Action & Shooters,82,33966.02,66010.55,51.46
+14,Free-to-Play ($0),1,Action & Shooters,82,31552.02,66010.55,47.8
+15,Free-to-Play ($0),1,Action & Shooters,80,31436.04,66010.55,47.62
+16,Free-to-Play ($0),1,Action & Shooters,78,28834.87,66010.55,43.68
+17,Free-to-Play ($0),1,Action & Shooters,77,26960.65,66010.55,40.84
+18,Free-to-Play ($0),1,Action & Shooters,74,29945.02,66010.55,45.36
+19,Free-to-Play ($0),1,Action & Shooters,74,31019.45,66010.55,46.99
+20,Free-to-Play ($0),1,Action & Shooters,73,30841.42,66010.55,46.72
+21,Free-to-Play ($0),1,Action & Shooters,73,30362.56,66010.55,46.0
+22,Free-to-Play ($0),1,Action & Shooters,70,31495.85,66010.55,47.71
+23,Free-to-Play ($0),1,Action & Shooters,73,37290.66,66010.55,56.49
+24,Free-to-Play ($0),1,Action & Shooters,74,34506.08,66010.55,52.27
+0,Free-to-Play ($0),1,Adventure & Casual,58,17003.29,17003.29,100.0
+1,Free-to-Play ($0),1,Adventure & Casual,56,16456.39,17003.29,96.78
+2,Free-to-Play ($0),1,Adventure & Casual,58,14076.89,17003.29,82.79
+3,Free-to-Play ($0),1,Adventure & Casual,56,11867.57,17003.29,69.8
+4,Free-to-Play ($0),1,Adventure & Casual,56,12317.18,17003.29,72.44
+5,Free-to-Play ($0),1,Adventure & Casual,55,12460.69,17003.29,73.28
+6,Free-to-Play ($0),1,Adventure & Casual,54,12240.79,17003.29,71.99
+7,Free-to-Play ($0),1,Adventure & Casual,56,11741.68,17003.29,69.06
+8,Free-to-Play ($0),1,Adventure & Casual,55,11004.75,17003.29,64.72
+9,Free-to-Play ($0),1,Adventure & Casual,53,10802.61,17003.29,63.53
+10,Free-to-Play ($0),1,Adventure & Casual,54,11540.27,17003.29,67.87
+11,Free-to-Play ($0),1,Adventure & Casual,54,12090.4,17003.29,71.11
+12,Free-to-Play ($0),1,Adventure & Casual,54,11688.3,17003.29,68.74
+13,Free-to-Play ($0),1,Adventure & Casual,53,11237.35,17003.29,66.09
+14,Free-to-Play ($0),1,Adventure & Casual,56,10740.59,17003.29,63.17
+15,Free-to-Play ($0),1,Adventure & Casual,53,11609.89,17003.29,68.28
+16,Free-to-Play ($0),1,Adventure & Casual,53,12093.94,17003.29,71.13
+17,Free-to-Play ($0),1,Adventure & Casual,53,12994.52,17003.29,76.42
+18,Free-to-Play ($0),1,Adventure & Casual,52,13436.35,17003.29,79.02
+19,Free-to-Play ($0),1,Adventure & Casual,51,13794.67,17003.29,81.13
+20,Free-to-Play ($0),1,Adventure & Casual,47,13628.76,17003.29,80.15
+21,Free-to-Play ($0),1,Adventure & Casual,48,13984.81,17003.29,82.25
+22,Free-to-Play ($0),1,Adventure & Casual,47,14357.43,17003.29,84.44
+23,Free-to-Play ($0),1,Adventure & Casual,47,15360.84,17003.29,90.34
+24,Free-to-Play ($0),1,Adventure & Casual,46,17960.79,17003.29,105.63
+0,Free-to-Play ($0),1,Indie & Free-to-Play,28,2245.59,2245.59,100.0
+1,Free-to-Play ($0),1,Indie & Free-to-Play,30,2444.39,2245.59,108.85
+2,Free-to-Play ($0),1,Indie & Free-to-Play,30,4842.09,2245.59,215.63
+3,Free-to-Play ($0),1,Indie & Free-to-Play,30,1524.73,2245.59,67.9
+4,Free-to-Play ($0),1,Indie & Free-to-Play,30,1072.36,2245.59,47.75
+5,Free-to-Play ($0),1,Indie & Free-to-Play,30,933.5,2245.59,41.57
+6,Free-to-Play ($0),1,Indie & Free-to-Play,29,937.87,2245.59,41.76
+7,Free-to-Play ($0),1,Indie & Free-to-Play,30,952.48,2245.59,42.42
+8,Free-to-Play ($0),1,Indie & Free-to-Play,29,925.44,2245.59,41.21
+9,Free-to-Play ($0),1,Indie & Free-to-Play,28,931.17,2245.59,41.47
+10,Free-to-Play ($0),1,Indie & Free-to-Play,29,868.57,2245.59,38.68
+11,Free-to-Play ($0),1,Indie & Free-to-Play,28,839.42,2245.59,37.38
+12,Free-to-Play ($0),1,Indie & Free-to-Play,29,834.94,2245.59,37.18
+13,Free-to-Play ($0),1,Indie & Free-to-Play,27,804.57,2245.59,35.83
+14,Free-to-Play ($0),1,Indie & Free-to-Play,28,785.26,2245.59,34.97
+15,Free-to-Play ($0),1,Indie & Free-to-Play,27,771.69,2245.59,34.36
+16,Free-to-Play ($0),1,Indie & Free-to-Play,25,742.97,2245.59,33.09
+17,Free-to-Play ($0),1,Indie & Free-to-Play,24,763.6,2245.59,34.0
+18,Free-to-Play ($0),1,Indie & Free-to-Play,25,781.96,2245.59,34.82
+19,Free-to-Play ($0),1,Indie & Free-to-Play,26,762.32,2245.59,33.95
+20,Free-to-Play ($0),1,Indie & Free-to-Play,26,806.94,2245.59,35.93
+21,Free-to-Play ($0),1,Indie & Free-to-Play,23,841.34,2245.59,37.47
+22,Free-to-Play ($0),1,Indie & Free-to-Play,25,961.01,2245.59,42.8
+23,Free-to-Play ($0),1,Indie & Free-to-Play,24,1038.96,2245.59,46.27
+24,Free-to-Play ($0),1,Indie & Free-to-Play,23,1051.14,2245.59,46.81
+0,Free-to-Play ($0),1,"RPG, MMO & Strategy",6,6885.64,6885.64,100.0
+1,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,14429.89,6885.64,209.56
+2,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,4812.41,6885.64,69.89
+3,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,2782.64,6885.64,40.41
+4,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,2325.86,6885.64,33.78
+5,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,1650.82,6885.64,23.97
+6,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,1870.44,6885.64,27.16
+7,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,1196.92,6885.64,17.38
+8,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,1332.89,6885.64,19.36
+9,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,1216.58,6885.64,17.67
+10,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,1130.94,6885.64,16.42
+11,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,6737.56,6885.64,97.85
+12,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,7825.88,6885.64,113.66
+13,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,5189.25,6885.64,75.36
+14,Free-to-Play ($0),1,"RPG, MMO & Strategy",9,4322.66,6885.64,62.78
+15,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,3576.71,6885.64,51.94
+16,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,3610.87,6885.64,52.44
+17,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,3361.53,6885.64,48.82
+18,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,3900.48,6885.64,56.65
+19,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,3718.15,6885.64,54.0
+20,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,4372.82,6885.64,63.51
+21,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,4698.93,6885.64,68.24
+22,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,5858.73,6885.64,85.09
+23,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,7899.42,6885.64,114.72
+24,Free-to-Play ($0),1,"RPG, MMO & Strategy",8,8042.35,6885.64,116.8
+0,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,4514.63,4514.63,100.0
+1,Free-to-Play ($0),1,"Simulation, Racing & Sports",5,5718.74,4514.63,126.67
+2,Free-to-Play ($0),1,"Simulation, Racing & Sports",5,3997.82,4514.63,88.55
+3,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3912.35,4514.63,86.66
+4,Free-to-Play ($0),1,"Simulation, Racing & Sports",5,3956.74,4514.63,87.64
+5,Free-to-Play ($0),1,"Simulation, Racing & Sports",5,3699.28,4514.63,81.94
+6,Free-to-Play ($0),1,"Simulation, Racing & Sports",5,3620.86,4514.63,80.2
+7,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3499.46,4514.63,77.51
+8,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,4489.16,4514.63,99.44
+9,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3764.38,4514.63,83.38
+10,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3519.78,4514.63,77.96
+11,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3268.03,4514.63,72.39
+12,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,2532.31,4514.63,56.09
+13,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1999.26,4514.63,44.28
+14,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,4858.66,4514.63,107.62
+15,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,2817.93,4514.63,62.42
+16,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,3249.77,4514.63,71.98
+17,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,2119.8,4514.63,46.95
+18,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1653.4,4514.63,36.62
+19,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1984.17,4514.63,43.95
+20,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1658.21,4514.63,36.73
+21,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1815.49,4514.63,40.21
+22,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,2155.82,4514.63,47.75
+23,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1591.75,4514.63,35.26
+24,Free-to-Play ($0),1,"Simulation, Racing & Sports",4,1454.6,4514.63,32.22
+0,Free-to-Play ($0),1,Software & Other,9,79.17,79.17,100.0
+1,Free-to-Play ($0),1,Software & Other,9,76.82,79.17,97.03
+2,Free-to-Play ($0),1,Software & Other,9,116.39,79.17,147.01
+3,Free-to-Play ($0),1,Software & Other,9,119.63,79.17,151.11
+4,Free-to-Play ($0),1,Software & Other,9,114.42,79.17,144.52
+5,Free-to-Play ($0),1,Software & Other,9,107.05,79.17,135.22
+6,Free-to-Play ($0),1,Software & Other,9,130.88,79.17,165.32
+7,Free-to-Play ($0),1,Software & Other,9,169.15,79.17,213.65
+8,Free-to-Play ($0),1,Software & Other,9,186.07,79.17,235.03
+9,Free-to-Play ($0),1,Software & Other,9,188.37,79.17,237.93
+10,Free-to-Play ($0),1,Software & Other,9,166.68,79.17,210.53
+11,Free-to-Play ($0),1,Software & Other,9,169.94,79.17,214.65
+12,Free-to-Play ($0),1,Software & Other,9,235.82,79.17,297.87
+13,Free-to-Play ($0),1,Software & Other,9,364.76,79.17,460.73
+14,Free-to-Play ($0),1,Software & Other,9,550.32,79.17,695.11
+15,Free-to-Play ($0),1,Software & Other,9,483.66,79.17,610.91
+16,Free-to-Play ($0),1,Software & Other,9,411.93,79.17,520.31
+17,Free-to-Play ($0),1,Software & Other,9,369.66,79.17,466.92
+18,Free-to-Play ($0),1,Software & Other,9,356.59,79.17,450.41
+19,Free-to-Play ($0),1,Software & Other,9,361.12,79.17,456.13
+20,Free-to-Play ($0),1,Software & Other,9,357.68,79.17,451.79
+21,Free-to-Play ($0),1,Software & Other,9,351.87,79.17,444.45
+22,Free-to-Play ($0),1,Software & Other,9,354.7,79.17,448.02
+23,Free-to-Play ($0),1,Software & Other,9,392.99,79.17,496.39
+24,Free-to-Play ($0),1,Software & Other,9,415.27,79.17,524.53
+0,Budget ($0.01-$9.99),2,Action & Shooters,375,709348.67,709348.67,100.0
+1,Budget ($0.01-$9.99),2,Action & Shooters,407,381985.19,709348.67,53.85
+2,Budget ($0.01-$9.99),2,Action & Shooters,393,174173.84,709348.67,24.55
+3,Budget ($0.01-$9.99),2,Action & Shooters,386,131137.09,709348.67,18.49
+4,Budget ($0.01-$9.99),2,Action & Shooters,380,128071.59,709348.67,18.05
+5,Budget ($0.01-$9.99),2,Action & Shooters,371,126759.99,709348.67,17.87
+6,Budget ($0.01-$9.99),2,Action & Shooters,375,108946.92,709348.67,15.36
+7,Budget ($0.01-$9.99),2,Action & Shooters,364,98951.49,709348.67,13.95
+8,Budget ($0.01-$9.99),2,Action & Shooters,371,114345.24,709348.67,16.12
+9,Budget ($0.01-$9.99),2,Action & Shooters,361,126315.41,709348.67,17.81
+10,Budget ($0.01-$9.99),2,Action & Shooters,359,122367.02,709348.67,17.25
+11,Budget ($0.01-$9.99),2,Action & Shooters,360,129773.6,709348.67,18.29
+12,Budget ($0.01-$9.99),2,Action & Shooters,357,126758.0,709348.67,17.87
+13,Budget ($0.01-$9.99),2,Action & Shooters,351,120138.85,709348.67,16.94
+14,Budget ($0.01-$9.99),2,Action & Shooters,346,111428.31,709348.67,15.71
+15,Budget ($0.01-$9.99),2,Action & Shooters,338,107494.16,709348.67,15.15
+16,Budget ($0.01-$9.99),2,Action & Shooters,339,114158.83,709348.67,16.09
+17,Budget ($0.01-$9.99),2,Action & Shooters,338,207470.28,709348.67,29.25
+18,Budget ($0.01-$9.99),2,Action & Shooters,327,204498.82,709348.67,28.83
+19,Budget ($0.01-$9.99),2,Action & Shooters,326,186769.66,709348.67,26.33
+20,Budget ($0.01-$9.99),2,Action & Shooters,312,161802.58,709348.67,22.81
+21,Budget ($0.01-$9.99),2,Action & Shooters,300,142143.08,709348.67,20.04
+22,Budget ($0.01-$9.99),2,Action & Shooters,300,119764.09,709348.67,16.88
+23,Budget ($0.01-$9.99),2,Action & Shooters,299,147168.64,709348.67,20.75
+24,Budget ($0.01-$9.99),2,Action & Shooters,304,131462.82,709348.67,18.53
+0,Budget ($0.01-$9.99),2,Adventure & Casual,226,108557.77,108557.77,100.0
+1,Budget ($0.01-$9.99),2,Adventure & Casual,258,89824.84,108557.77,82.74
+2,Budget ($0.01-$9.99),2,Adventure & Casual,243,49369.7,108557.77,45.48
+3,Budget ($0.01-$9.99),2,Adventure & Casual,244,39934.25,108557.77,36.79
+4,Budget ($0.01-$9.99),2,Adventure & Casual,237,40010.17,108557.77,36.86
+5,Budget ($0.01-$9.99),2,Adventure & Casual,239,47772.88,108557.77,44.01
+6,Budget ($0.01-$9.99),2,Adventure & Casual,242,37710.59,108557.77,34.74
+7,Budget ($0.01-$9.99),2,Adventure & Casual,233,33699.76,108557.77,31.04
+8,Budget ($0.01-$9.99),2,Adventure & Casual,235,35843.71,108557.77,33.02
+9,Budget ($0.01-$9.99),2,Adventure & Casual,237,38893.95,108557.77,35.83
+10,Budget ($0.01-$9.99),2,Adventure & Casual,226,41647.81,108557.77,38.36
+11,Budget ($0.01-$9.99),2,Adventure & Casual,227,40156.19,108557.77,36.99
+12,Budget ($0.01-$9.99),2,Adventure & Casual,229,42646.13,108557.77,39.28
+13,Budget ($0.01-$9.99),2,Adventure & Casual,219,47594.2,108557.77,43.84
+14,Budget ($0.01-$9.99),2,Adventure & Casual,218,45535.89,108557.77,41.95
+15,Budget ($0.01-$9.99),2,Adventure & Casual,215,51594.99,108557.77,47.53
+16,Budget ($0.01-$9.99),2,Adventure & Casual,216,52012.45,108557.77,47.91
+17,Budget ($0.01-$9.99),2,Adventure & Casual,209,59986.28,108557.77,55.26
+18,Budget ($0.01-$9.99),2,Adventure & Casual,212,59065.59,108557.77,54.41
+19,Budget ($0.01-$9.99),2,Adventure & Casual,195,56650.72,108557.77,52.18
+20,Budget ($0.01-$9.99),2,Adventure & Casual,196,59278.45,108557.77,54.61
+21,Budget ($0.01-$9.99),2,Adventure & Casual,199,62425.7,108557.77,57.5
+22,Budget ($0.01-$9.99),2,Adventure & Casual,196,63014.68,108557.77,58.05
+23,Budget ($0.01-$9.99),2,Adventure & Casual,194,61922.11,108557.77,57.04
+24,Budget ($0.01-$9.99),2,Adventure & Casual,187,63813.36,108557.77,58.78
+0,Budget ($0.01-$9.99),2,Indie & Free-to-Play,81,40217.2,40217.2,100.0
+1,Budget ($0.01-$9.99),2,Indie & Free-to-Play,91,49791.57,40217.2,123.81
+2,Budget ($0.01-$9.99),2,Indie & Free-to-Play,86,28854.69,40217.2,71.75
+3,Budget ($0.01-$9.99),2,Indie & Free-to-Play,83,22857.91,40217.2,56.84
+4,Budget ($0.01-$9.99),2,Indie & Free-to-Play,82,20601.42,40217.2,51.23
+5,Budget ($0.01-$9.99),2,Indie & Free-to-Play,83,19660.92,40217.2,48.89
+6,Budget ($0.01-$9.99),2,Indie & Free-to-Play,81,20611.57,40217.2,51.25
+7,Budget ($0.01-$9.99),2,Indie & Free-to-Play,81,22317.18,40217.2,55.49
+8,Budget ($0.01-$9.99),2,Indie & Free-to-Play,82,22640.33,40217.2,56.3
+9,Budget ($0.01-$9.99),2,Indie & Free-to-Play,79,20820.99,40217.2,51.77
+10,Budget ($0.01-$9.99),2,Indie & Free-to-Play,81,19176.36,40217.2,47.68
+11,Budget ($0.01-$9.99),2,Indie & Free-to-Play,79,20572.98,40217.2,51.15
+12,Budget ($0.01-$9.99),2,Indie & Free-to-Play,82,28041.46,40217.2,69.73
+13,Budget ($0.01-$9.99),2,Indie & Free-to-Play,79,25527.72,40217.2,63.47
+14,Budget ($0.01-$9.99),2,Indie & Free-to-Play,77,21679.44,40217.2,53.91
+15,Budget ($0.01-$9.99),2,Indie & Free-to-Play,76,20673.32,40217.2,51.4
+16,Budget ($0.01-$9.99),2,Indie & Free-to-Play,79,19885.48,40217.2,49.45
+17,Budget ($0.01-$9.99),2,Indie & Free-to-Play,78,24124.18,40217.2,59.98
+18,Budget ($0.01-$9.99),2,Indie & Free-to-Play,78,23772.19,40217.2,59.11
+19,Budget ($0.01-$9.99),2,Indie & Free-to-Play,76,23879.45,40217.2,59.38
+20,Budget ($0.01-$9.99),2,Indie & Free-to-Play,76,22039.83,40217.2,54.8
+21,Budget ($0.01-$9.99),2,Indie & Free-to-Play,75,20560.06,40217.2,51.12
+22,Budget ($0.01-$9.99),2,Indie & Free-to-Play,77,20268.4,40217.2,50.4
+23,Budget ($0.01-$9.99),2,Indie & Free-to-Play,77,24678.97,40217.2,61.36
+24,Budget ($0.01-$9.99),2,Indie & Free-to-Play,75,26388.55,40217.2,65.62
+0,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,47907.85,47907.85,100.0
+1,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",39,21641.26,47907.85,45.17
+2,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",38,13081.01,47907.85,27.3
+3,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",38,12563.13,47907.85,26.22
+4,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",38,8959.53,47907.85,18.7
+5,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,10374.69,47907.85,21.66
+6,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,9113.31,47907.85,19.02
+7,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,10313.11,47907.85,21.53
+8,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,8600.65,47907.85,17.95
+9,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",38,8685.8,47907.85,18.13
+10,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,8123.06,47907.85,16.96
+11,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,7891.72,47907.85,16.47
+12,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",36,9081.12,47907.85,18.96
+13,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",36,8699.94,47907.85,18.16
+14,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",37,8793.94,47907.85,18.36
+15,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,10345.44,47907.85,21.59
+16,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,8909.06,47907.85,18.6
+17,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",36,7708.33,47907.85,16.09
+18,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,10373.7,47907.85,21.65
+19,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,9039.06,47907.85,18.87
+20,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,8880.03,47907.85,18.54
+21,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,8328.06,47907.85,17.38
+22,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,8973.3,47907.85,18.73
+23,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",35,8846.97,47907.85,18.47
+24,Budget ($0.01-$9.99),2,"RPG, MMO & Strategy",33,9696.1,47907.85,20.24
+0,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",35,45201.46,45201.46,100.0
+1,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,21104.98,45201.46,46.69
+2,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,7011.75,45201.46,15.51
+3,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",37,4770.25,45201.46,10.55
+4,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,4466.33,45201.46,9.88
+5,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",39,5230.64,45201.46,11.57
+6,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,6856.06,45201.46,15.17
+7,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",37,6560.67,45201.46,14.51
+8,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",37,5288.06,45201.46,11.7
+9,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",36,4592.9,45201.46,10.16
+10,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,5446.32,45201.46,12.05
+11,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",39,4610.38,45201.46,10.2
+12,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,5819.49,45201.46,12.87
+13,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,4946.8,45201.46,10.94
+14,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,4002.23,45201.46,8.85
+15,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",38,4229.92,45201.46,9.36
+16,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",39,3712.03,45201.46,8.21
+17,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",39,4432.49,45201.46,9.81
+18,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",37,6363.94,45201.46,14.08
+19,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",37,4702.92,45201.46,10.4
+20,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",36,4832.93,45201.46,10.69
+21,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",35,7333.2,45201.46,16.22
+22,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",35,7430.45,45201.46,16.44
+23,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",34,5683.92,45201.46,12.57
+24,Budget ($0.01-$9.99),2,"Simulation, Racing & Sports",36,5280.23,45201.46,11.68
+0,Budget ($0.01-$9.99),2,Software & Other,8,1124.18,1124.18,100.0
+1,Budget ($0.01-$9.99),2,Software & Other,9,1320.78,1124.18,117.49
+2,Budget ($0.01-$9.99),2,Software & Other,8,1245.92,1124.18,110.83
+3,Budget ($0.01-$9.99),2,Software & Other,9,1345.21,1124.18,119.66
+4,Budget ($0.01-$9.99),2,Software & Other,7,1429.3,1124.18,127.14
+5,Budget ($0.01-$9.99),2,Software & Other,8,1411.09,1124.18,125.52
+6,Budget ($0.01-$9.99),2,Software & Other,7,1428.28,1124.18,127.05
+7,Budget ($0.01-$9.99),2,Software & Other,8,1405.69,1124.18,125.04
+8,Budget ($0.01-$9.99),2,Software & Other,7,1119.83,1124.18,99.61
+9,Budget ($0.01-$9.99),2,Software & Other,8,1125.94,1124.18,100.16
+10,Budget ($0.01-$9.99),2,Software & Other,9,1236.13,1124.18,109.96
+11,Budget ($0.01-$9.99),2,Software & Other,8,1315.16,1124.18,116.99
+12,Budget ($0.01-$9.99),2,Software & Other,9,1273.26,1124.18,113.26
+13,Budget ($0.01-$9.99),2,Software & Other,9,1183.72,1124.18,105.3
+14,Budget ($0.01-$9.99),2,Software & Other,8,1212.94,1124.18,107.9
+15,Budget ($0.01-$9.99),2,Software & Other,8,1290.47,1124.18,114.79
+16,Budget ($0.01-$9.99),2,Software & Other,9,1311.5,1124.18,116.66
+17,Budget ($0.01-$9.99),2,Software & Other,9,1293.78,1124.18,115.09
+18,Budget ($0.01-$9.99),2,Software & Other,8,1224.56,1124.18,108.93
+19,Budget ($0.01-$9.99),2,Software & Other,7,1188.17,1124.18,105.69
+20,Budget ($0.01-$9.99),2,Software & Other,7,1193.72,1124.18,106.19
+21,Budget ($0.01-$9.99),2,Software & Other,7,1203.78,1124.18,107.08
+22,Budget ($0.01-$9.99),2,Software & Other,7,1350.1,1124.18,120.1
+23,Budget ($0.01-$9.99),2,Software & Other,7,1743.54,1124.18,155.09
+24,Budget ($0.01-$9.99),2,Software & Other,7,1963.61,1124.18,174.67
+0,Mid-Tier ($10-$29.99),3,Action & Shooters,113,282626.37,282626.37,100.0
+1,Mid-Tier ($10-$29.99),3,Action & Shooters,128,236017.35,282626.37,83.51
+2,Mid-Tier ($10-$29.99),3,Action & Shooters,126,148566.28,282626.37,52.57
+3,Mid-Tier ($10-$29.99),3,Action & Shooters,125,112332.4,282626.37,39.75
+4,Mid-Tier ($10-$29.99),3,Action & Shooters,124,102428.58,282626.37,36.24
+5,Mid-Tier ($10-$29.99),3,Action & Shooters,122,95670.33,282626.37,33.85
+6,Mid-Tier ($10-$29.99),3,Action & Shooters,120,98636.14,282626.37,34.9
+7,Mid-Tier ($10-$29.99),3,Action & Shooters,121,99608.49,282626.37,35.24
+8,Mid-Tier ($10-$29.99),3,Action & Shooters,119,88744.67,282626.37,31.4
+9,Mid-Tier ($10-$29.99),3,Action & Shooters,118,92977.26,282626.37,32.9
+10,Mid-Tier ($10-$29.99),3,Action & Shooters,116,94097.17,282626.37,33.29
+11,Mid-Tier ($10-$29.99),3,Action & Shooters,117,97332.33,282626.37,34.44
+12,Mid-Tier ($10-$29.99),3,Action & Shooters,117,112632.42,282626.37,39.85
+13,Mid-Tier ($10-$29.99),3,Action & Shooters,116,107605.87,282626.37,38.07
+14,Mid-Tier ($10-$29.99),3,Action & Shooters,115,113881.79,282626.37,40.29
+15,Mid-Tier ($10-$29.99),3,Action & Shooters,111,109833.03,282626.37,38.86
+16,Mid-Tier ($10-$29.99),3,Action & Shooters,111,108145.31,282626.37,38.26
+17,Mid-Tier ($10-$29.99),3,Action & Shooters,110,108696.27,282626.37,38.46
+18,Mid-Tier ($10-$29.99),3,Action & Shooters,110,100536.41,282626.37,35.57
+19,Mid-Tier ($10-$29.99),3,Action & Shooters,110,109225.58,282626.37,38.65
+20,Mid-Tier ($10-$29.99),3,Action & Shooters,110,113605.9,282626.37,40.2
+21,Mid-Tier ($10-$29.99),3,Action & Shooters,109,118767.15,282626.37,42.02
+22,Mid-Tier ($10-$29.99),3,Action & Shooters,107,117382.57,282626.37,41.53
+23,Mid-Tier ($10-$29.99),3,Action & Shooters,106,117111.19,282626.37,41.44
+24,Mid-Tier ($10-$29.99),3,Action & Shooters,104,125880.19,282626.37,44.54
+0,Mid-Tier ($10-$29.99),3,Adventure & Casual,55,34413.35,34413.35,100.0
+1,Mid-Tier ($10-$29.99),3,Adventure & Casual,60,42898.92,34413.35,124.66
+2,Mid-Tier ($10-$29.99),3,Adventure & Casual,58,25461.24,34413.35,73.99
+3,Mid-Tier ($10-$29.99),3,Adventure & Casual,58,16012.59,34413.35,46.53
+4,Mid-Tier ($10-$29.99),3,Adventure & Casual,58,12287.23,34413.35,35.7
+5,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,12402.74,34413.35,36.04
+6,Mid-Tier ($10-$29.99),3,Adventure & Casual,57,15528.22,34413.35,45.12
+7,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,20779.61,34413.35,60.38
+8,Mid-Tier ($10-$29.99),3,Adventure & Casual,57,13456.24,34413.35,39.1
+9,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,12355.58,34413.35,35.9
+10,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,11322.98,34413.35,32.9
+11,Mid-Tier ($10-$29.99),3,Adventure & Casual,55,10735.35,34413.35,31.2
+12,Mid-Tier ($10-$29.99),3,Adventure & Casual,57,11614.3,34413.35,33.75
+13,Mid-Tier ($10-$29.99),3,Adventure & Casual,55,16694.54,34413.35,48.51
+14,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,12124.5,34413.35,35.23
+15,Mid-Tier ($10-$29.99),3,Adventure & Casual,56,10960.63,34413.35,31.85
+16,Mid-Tier ($10-$29.99),3,Adventure & Casual,53,10358.3,34413.35,30.1
+17,Mid-Tier ($10-$29.99),3,Adventure & Casual,55,11692.81,34413.35,33.98
+18,Mid-Tier ($10-$29.99),3,Adventure & Casual,52,12249.34,34413.35,35.59
+19,Mid-Tier ($10-$29.99),3,Adventure & Casual,54,12725.29,34413.35,36.98
+20,Mid-Tier ($10-$29.99),3,Adventure & Casual,54,10948.23,34413.35,31.81
+21,Mid-Tier ($10-$29.99),3,Adventure & Casual,54,13730.37,34413.35,39.9
+22,Mid-Tier ($10-$29.99),3,Adventure & Casual,55,11754.95,34413.35,34.16
+23,Mid-Tier ($10-$29.99),3,Adventure & Casual,51,16709.03,34413.35,48.55
+24,Mid-Tier ($10-$29.99),3,Adventure & Casual,51,12283.16,34413.35,35.69
+0,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,41,15185.86,15185.86,100.0
+1,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,45,15243.32,15185.86,100.38
+2,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,45,9675.12,15185.86,63.71
+3,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,45,7042.63,15185.86,46.38
+4,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,44,6685.32,15185.86,44.02
+5,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,5952.26,15185.86,39.2
+6,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,44,6510.5,15185.86,42.87
+7,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,7431.82,15185.86,48.94
+8,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,42,6567.58,15185.86,43.25
+9,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,44,6581.91,15185.86,43.34
+10,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6389.08,15185.86,42.07
+11,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6731.16,15185.86,44.33
+12,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6909.06,15185.86,45.5
+13,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,42,6800.14,15185.86,44.78
+14,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6053.35,15185.86,39.86
+15,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6649.24,15185.86,43.79
+16,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,42,6134.25,15185.86,40.39
+17,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,7008.38,15185.86,46.15
+18,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,43,6707.13,15185.86,44.17
+19,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,41,6944.59,15185.86,45.73
+20,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,41,6865.75,15185.86,45.21
+21,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,42,6828.84,15185.86,44.97
+22,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,39,7138.61,15185.86,47.01
+23,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,40,7073.3,15185.86,46.58
+24,Mid-Tier ($10-$29.99),3,Indie & Free-to-Play,39,6857.3,15185.86,45.16
+0,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",12,29294.17,29294.17,100.0
+1,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,25236.05,29294.17,86.15
+2,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,10263.74,29294.17,35.04
+3,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,8072.02,29294.17,27.56
+4,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,8911.21,29294.17,30.42
+5,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7086.25,29294.17,24.19
+6,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7837.39,29294.17,26.75
+7,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7575.19,29294.17,25.86
+8,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,8013.2,29294.17,27.35
+9,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6856.9,29294.17,23.41
+10,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6849.31,29294.17,23.38
+11,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7022.89,29294.17,23.97
+12,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6299.03,29294.17,21.5
+13,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,5892.49,29294.17,20.11
+14,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6385.18,29294.17,21.8
+15,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6920.91,29294.17,23.63
+16,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7620.2,29294.17,26.01
+17,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,7649.05,29294.17,26.11
+18,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,6484.9,29294.17,22.14
+19,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,5903.38,29294.17,20.15
+20,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,5873.35,29294.17,20.05
+21,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,5865.13,29294.17,20.02
+22,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",15,5992.37,29294.17,20.46
+23,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",14,6224.71,29294.17,21.25
+24,Mid-Tier ($10-$29.99),3,"RPG, MMO & Strategy",14,6361.46,29294.17,21.72
+0,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",17,82065.18,82065.18,100.0
+1,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,51531.59,82065.18,62.79
+2,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,28922.6,82065.18,35.24
+3,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,22192.45,82065.18,27.04
+4,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,18774.74,82065.18,22.88
+5,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,19181.44,82065.18,23.37
+6,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,18998.88,82065.18,23.15
+7,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,18125.8,82065.18,22.09
+8,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,19244.74,82065.18,23.45
+9,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,20692.21,82065.18,25.21
+10,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,20473.53,82065.18,24.95
+11,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,22111.78,82065.18,26.94
+12,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,23253.6,82065.18,28.34
+13,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,28460.33,82065.18,34.68
+14,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",20,27290.31,82065.18,33.25
+15,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,25375.12,82065.18,30.92
+16,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,27381.36,82065.18,33.37
+17,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",18,31094.85,82065.18,37.89
+18,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,27886.74,82065.18,33.98
+19,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,25797.84,82065.18,31.44
+20,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",19,29352.99,82065.18,35.77
+21,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",18,33171.69,82065.18,40.42
+22,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",18,30569.64,82065.18,37.25
+23,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",18,31755.61,82065.18,38.7
+24,Mid-Tier ($10-$29.99),3,"Simulation, Racing & Sports",18,32644.96,82065.18,39.78
+0,Mid-Tier ($10-$29.99),3,Software & Other,1,0.89,0.89,100.0
+1,Mid-Tier ($10-$29.99),3,Software & Other,2,0.93,0.89,104.49
+2,Mid-Tier ($10-$29.99),3,Software & Other,1,0.64,0.89,71.91
+3,Mid-Tier ($10-$29.99),3,Software & Other,1,1.03,0.89,115.73
+4,Mid-Tier ($10-$29.99),3,Software & Other,1,1.28,0.89,143.82
+5,Mid-Tier ($10-$29.99),3,Software & Other,2,2.37,0.89,266.29
+6,Mid-Tier ($10-$29.99),3,Software & Other,1,2.52,0.89,283.15
+7,Mid-Tier ($10-$29.99),3,Software & Other,1,2.22,0.89,249.44
+8,Mid-Tier ($10-$29.99),3,Software & Other,1,2.55,0.89,286.52
+9,Mid-Tier ($10-$29.99),3,Software & Other,1,2.73,0.89,306.74
+10,Mid-Tier ($10-$29.99),3,Software & Other,1,3.27,0.89,367.42
+11,Mid-Tier ($10-$29.99),3,Software & Other,1,3.23,0.89,362.92
+12,Mid-Tier ($10-$29.99),3,Software & Other,1,2.73,0.89,306.74
+13,Mid-Tier ($10-$29.99),3,Software & Other,1,2.94,0.89,330.34
+14,Mid-Tier ($10-$29.99),3,Software & Other,1,2.07,0.89,232.58
+15,Mid-Tier ($10-$29.99),3,Software & Other,1,2.25,0.89,252.81
+16,Mid-Tier ($10-$29.99),3,Software & Other,1,2.97,0.89,333.71
+17,Mid-Tier ($10-$29.99),3,Software & Other,1,2.54,0.89,285.39
+18,Mid-Tier ($10-$29.99),3,Software & Other,1,3.01,0.89,338.2
+19,Mid-Tier ($10-$29.99),3,Software & Other,1,1.88,0.89,211.24
+20,Mid-Tier ($10-$29.99),3,Software & Other,1,1.79,0.89,201.12
+21,Mid-Tier ($10-$29.99),3,Software & Other,1,3.26,0.89,366.29
+22,Mid-Tier ($10-$29.99),3,Software & Other,1,5.14,0.89,577.53
+23,Mid-Tier ($10-$29.99),3,Software & Other,1,6.36,0.89,714.61
+24,Mid-Tier ($10-$29.99),3,Software & Other,1,6.81,0.89,765.17
+0,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,499.95,499.95,100.0
+1,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,170.81,499.95,34.17
+2,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,104.75,499.95,20.95
+3,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,71.52,499.95,14.31
+4,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,62.6,499.95,12.52
+5,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,79.89,499.95,15.98
+6,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,60.88,499.95,12.18
+7,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,47.43,499.95,9.49
+8,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,47.7,499.95,9.54
+9,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,49.99,499.95,10.0
+10,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,48.69,499.95,9.74
+11,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,103.35,499.95,20.67
+12,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,77.57,499.95,15.52
+13,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,54.22,499.95,10.85
+14,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,52.76,499.95,10.55
+15,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,50.64,499.95,10.13
+16,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,55.78,499.95,11.16
+17,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,49.09,499.95,9.82
+18,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,48.57,499.95,9.71
+19,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,40.31,499.95,8.06
+20,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,43.59,499.95,8.72
+21,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,63.55,499.95,12.71
+22,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,53.07,499.95,10.62
+23,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,51.6,499.95,10.32
+24,Mid-Tier ($10-$29.99),3,Unknown / Delisted,1,70.57,499.95,14.12
+0,Premium ($30-$59.99),4,Action & Shooters,12,184067.09,184067.09,100.0
+1,Premium ($30-$59.99),4,Action & Shooters,13,93675.71,184067.09,50.89
+2,Premium ($30-$59.99),4,Action & Shooters,13,56415.93,184067.09,30.65
+3,Premium ($30-$59.99),4,Action & Shooters,13,42867.26,184067.09,23.29
+4,Premium ($30-$59.99),4,Action & Shooters,13,43830.08,184067.09,23.81
+5,Premium ($30-$59.99),4,Action & Shooters,13,47348.11,184067.09,25.72
+6,Premium ($30-$59.99),4,Action & Shooters,13,40809.2,184067.09,22.17
+7,Premium ($30-$59.99),4,Action & Shooters,13,37943.42,184067.09,20.61
+8,Premium ($30-$59.99),4,Action & Shooters,13,47666.93,184067.09,25.9
+9,Premium ($30-$59.99),4,Action & Shooters,13,54804.41,184067.09,29.77
+10,Premium ($30-$59.99),4,Action & Shooters,13,59875.17,184067.09,32.53
+11,Premium ($30-$59.99),4,Action & Shooters,13,60130.23,184067.09,32.67
+12,Premium ($30-$59.99),4,Action & Shooters,13,55343.83,184067.09,30.07
+13,Premium ($30-$59.99),4,Action & Shooters,13,52425.95,184067.09,28.48
+14,Premium ($30-$59.99),4,Action & Shooters,13,50287.27,184067.09,27.32
+15,Premium ($30-$59.99),4,Action & Shooters,13,48138.14,184067.09,26.15
+16,Premium ($30-$59.99),4,Action & Shooters,13,59888.93,184067.09,32.54
+17,Premium ($30-$59.99),4,Action & Shooters,13,74002.55,184067.09,40.2
+18,Premium ($30-$59.99),4,Action & Shooters,13,70204.61,184067.09,38.14
+19,Premium ($30-$59.99),4,Action & Shooters,13,63107.98,184067.09,34.29
+20,Premium ($30-$59.99),4,Action & Shooters,13,61453.46,184067.09,33.39
+21,Premium ($30-$59.99),4,Action & Shooters,13,56962.35,184067.09,30.95
+22,Premium ($30-$59.99),4,Action & Shooters,13,65358.91,184067.09,35.51
+23,Premium ($30-$59.99),4,Action & Shooters,13,64945.49,184067.09,35.28
+24,Premium ($30-$59.99),4,Action & Shooters,13,64013.43,184067.09,34.78
+0,Premium ($30-$59.99),4,Adventure & Casual,4,15891.83,15891.83,100.0
+1,Premium ($30-$59.99),4,Adventure & Casual,4,16523.6,15891.83,103.98
+2,Premium ($30-$59.99),4,Adventure & Casual,4,13802.88,15891.83,86.86
+3,Premium ($30-$59.99),4,Adventure & Casual,4,12233.36,15891.83,76.98
+4,Premium ($30-$59.99),4,Adventure & Casual,4,10835.36,15891.83,68.18
+5,Premium ($30-$59.99),4,Adventure & Casual,4,11871.31,15891.83,74.7
+6,Premium ($30-$59.99),4,Adventure & Casual,4,13197.68,15891.83,83.05
+7,Premium ($30-$59.99),4,Adventure & Casual,4,10738.94,15891.83,67.58
+8,Premium ($30-$59.99),4,Adventure & Casual,4,10366.03,15891.83,65.23
+9,Premium ($30-$59.99),4,Adventure & Casual,4,10413.13,15891.83,65.53
+10,Premium ($30-$59.99),4,Adventure & Casual,4,9634.94,15891.83,60.63
+11,Premium ($30-$59.99),4,Adventure & Casual,4,9706.21,15891.83,61.08
+12,Premium ($30-$59.99),4,Adventure & Casual,4,10846.39,15891.83,68.25
+13,Premium ($30-$59.99),4,Adventure & Casual,4,12139.85,15891.83,76.39
+14,Premium ($30-$59.99),4,Adventure & Casual,4,11947.26,15891.83,75.18
+15,Premium ($30-$59.99),4,Adventure & Casual,4,10719.67,15891.83,67.45
+16,Premium ($30-$59.99),4,Adventure & Casual,4,10547.28,15891.83,66.37
+17,Premium ($30-$59.99),4,Adventure & Casual,4,11865.78,15891.83,74.67
+18,Premium ($30-$59.99),4,Adventure & Casual,4,10831.69,15891.83,68.16
+19,Premium ($30-$59.99),4,Adventure & Casual,3,9990.26,15891.83,62.86
+20,Premium ($30-$59.99),4,Adventure & Casual,3,11934.18,15891.83,75.1
+21,Premium ($30-$59.99),4,Adventure & Casual,4,11913.44,15891.83,74.97
+22,Premium ($30-$59.99),4,Adventure & Casual,4,11169.31,15891.83,70.28
+23,Premium ($30-$59.99),4,Adventure & Casual,3,11270.13,15891.83,70.92
+24,Premium ($30-$59.99),4,Adventure & Casual,4,11219.24,15891.83,70.6
+0,Premium ($30-$59.99),4,Indie & Free-to-Play,3,13029.68,13029.68,100.0
+1,Premium ($30-$59.99),4,Indie & Free-to-Play,3,13306.85,13029.68,102.13
+2,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10103.29,13029.68,77.54
+3,Premium ($30-$59.99),4,Indie & Free-to-Play,3,11916.11,13029.68,91.45
+4,Premium ($30-$59.99),4,Indie & Free-to-Play,3,11678.1,13029.68,89.63
+5,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10599.2,13029.68,81.35
+6,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10642.16,13029.68,81.68
+7,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10841.81,13029.68,83.21
+8,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10381.61,13029.68,79.68
+9,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10050.1,13029.68,77.13
+10,Premium ($30-$59.99),4,Indie & Free-to-Play,3,11425.72,13029.68,87.69
+11,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10471.37,13029.68,80.37
+12,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10065.32,13029.68,77.25
+13,Premium ($30-$59.99),4,Indie & Free-to-Play,3,10041.55,13029.68,77.07
+14,Premium ($30-$59.99),4,Indie & Free-to-Play,3,9978.45,13029.68,76.58
+15,Premium ($30-$59.99),4,Indie & Free-to-Play,2,12121.68,13029.68,93.03
+16,Premium ($30-$59.99),4,Indie & Free-to-Play,3,15447.79,13029.68,118.56
+17,Premium ($30-$59.99),4,Indie & Free-to-Play,2,26118.4,13029.68,200.45
+18,Premium ($30-$59.99),4,Indie & Free-to-Play,2,17578.82,13029.68,134.91
+19,Premium ($30-$59.99),4,Indie & Free-to-Play,2,14830.78,13029.68,113.82
+20,Premium ($30-$59.99),4,Indie & Free-to-Play,3,14319.56,13029.68,109.9
+21,Premium ($30-$59.99),4,Indie & Free-to-Play,2,15252.7,13029.68,117.06
+22,Premium ($30-$59.99),4,Indie & Free-to-Play,2,16538.32,13029.68,126.93
+23,Premium ($30-$59.99),4,Indie & Free-to-Play,2,15334.18,13029.68,117.69
+24,Premium ($30-$59.99),4,Indie & Free-to-Play,2,13859.78,13029.68,106.37
+0,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,6194.37,6194.37,100.0
+1,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,2430.47,6194.37,39.24
+2,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1554.84,6194.37,25.1
+3,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1186.7,6194.37,19.16
+4,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1367.6,6194.37,22.08
+5,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1490.26,6194.37,24.06
+6,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1016.95,6194.37,16.42
+7,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1070.44,6194.37,17.28
+8,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1272.69,6194.37,20.55
+9,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1298.86,6194.37,20.97
+10,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1301.62,6194.37,21.01
+11,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1272.84,6194.37,20.55
+12,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1053.81,6194.37,17.01
+13,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1015.08,6194.37,16.39
+14,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1045.38,6194.37,16.88
+15,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1235.62,6194.37,19.95
+16,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1085.02,6194.37,17.52
+17,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1157.49,6194.37,18.69
+18,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1046.17,6194.37,16.89
+19,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1089.13,6194.37,17.58
+20,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1398.48,6194.37,22.58
+21,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1244.92,6194.37,20.1
+22,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1292.41,6194.37,20.86
+23,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1365.05,6194.37,22.04
+24,Premium ($30-$59.99),4,"RPG, MMO & Strategy",6,1351.61,6194.37,21.82
+0,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,482.57,482.57,100.0
+1,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,155.53,482.57,32.23
+2,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,94.07,482.57,19.49
+3,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,52.66,482.57,10.91
+4,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,42.94,482.57,8.9
+5,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,51.62,482.57,10.7
+6,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,59.62,482.57,12.35
+7,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,88.88,482.57,18.42
+8,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,73.29,482.57,15.19
+9,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,80.63,482.57,16.71
+10,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,65.88,482.57,13.65
+11,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,90.07,482.57,18.66
+12,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,77.75,482.57,16.11
+13,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,80.26,482.57,16.63
+14,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,73.74,482.57,15.28
+15,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,58.84,482.57,12.19
+16,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,58.66,482.57,12.16
+17,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,64.5,482.57,13.37
+18,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,57.6,482.57,11.94
+19,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,53.52,482.57,11.09
+20,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,58.59,482.57,12.14
+21,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,60.38,482.57,12.51
+22,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,63.08,482.57,13.07
+23,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,56.27,482.57,11.66
+24,Premium ($30-$59.99),4,"Simulation, Racing & Sports",4,55.38,482.57,11.48
+0,Premium ($30-$59.99),4,Software & Other,2,3.27,3.27,100.0
+1,Premium ($30-$59.99),4,Software & Other,2,2.04,3.27,62.39
+2,Premium ($30-$59.99),4,Software & Other,2,2.81,3.27,85.93
+3,Premium ($30-$59.99),4,Software & Other,2,4.77,3.27,145.87
+4,Premium ($30-$59.99),4,Software & Other,2,3.91,3.27,119.57
+5,Premium ($30-$59.99),4,Software & Other,2,4.25,3.27,129.97
+6,Premium ($30-$59.99),4,Software & Other,2,4.86,3.27,148.62
+7,Premium ($30-$59.99),4,Software & Other,2,4.07,3.27,124.46
+8,Premium ($30-$59.99),4,Software & Other,2,4.99,3.27,152.6
+9,Premium ($30-$59.99),4,Software & Other,2,5.72,3.27,174.92
+10,Premium ($30-$59.99),4,Software & Other,2,3.91,3.27,119.57
+11,Premium ($30-$59.99),4,Software & Other,2,6.83,3.27,208.87
+12,Premium ($30-$59.99),4,Software & Other,2,5.59,3.27,170.95
+13,Premium ($30-$59.99),4,Software & Other,2,4.92,3.27,150.46
+14,Premium ($30-$59.99),4,Software & Other,2,5.31,3.27,162.39
+15,Premium ($30-$59.99),4,Software & Other,2,6.61,3.27,202.14
+16,Premium ($30-$59.99),4,Software & Other,2,6.19,3.27,189.3
+17,Premium ($30-$59.99),4,Software & Other,2,8.02,3.27,245.26
+18,Premium ($30-$59.99),4,Software & Other,2,8.58,3.27,262.39
+19,Premium ($30-$59.99),4,Software & Other,2,6.28,3.27,192.05
+20,Premium ($30-$59.99),4,Software & Other,2,6.89,3.27,210.7
+21,Premium ($30-$59.99),4,Software & Other,2,7.18,3.27,219.57
+22,Premium ($30-$59.99),4,Software & Other,2,6.7,3.27,204.89
+23,Premium ($30-$59.99),4,Software & Other,2,7.49,3.27,229.05
+24,Premium ($30-$59.99),4,Software & Other,2,6.95,3.27,212.54

@@ -1,0 +1,107 @@
+{
+  "files": {
+    "steamcharts.csv": {
+      "size_mb": 37.89,
+      "rows": 612265,
+      "columns": 7
+    },
+    "games.csv": {
+      "size_mb": 534.4,
+      "rows": 155369,
+      "columns": 46
+    }
+  },
+  "steamcharts_profile": {
+    "total_rows": 612265,
+    "distinct_appids": 6729,
+    "last_30_days_rows": 0.0,
+    "other_bad_month_rows": 0.0,
+    "bad_appid": 0.0,
+    "bad_avg_players": 0.0,
+    "zero_avg_players": 1235.0,
+    "bad_peak_players": 0.0,
+    "zero_peak_players": 1140.0,
+    "avg_gt_peak": 0.0,
+    "non_numeric_gain": 6728.0,
+    "missing_name": 0.0,
+    "min_month": "2012-07-01 00:00:00",
+    "max_month": "2025-09-01 00:00:00"
+  },
+  "steamcharts_duplicate_appid_month": 0,
+  "steamcharts_unparsed_months_top10": [],
+  "games_profile": {
+    "total_rows": 155369,
+    "distinct_appids": 155369,
+    "duplicate_appids": 0,
+    "bad_appid": 0.0,
+    "missing_name": 3.0,
+    "bad_price": 0.0,
+    "missing_genres": 8439.0,
+    "missing_developers": 8463.0,
+    "missing_publishers": 8869.0,
+    "missing_release_date": 0.0,
+    "negative_reviews": 0.0,
+    "uses_ai_true": 22163.0
+  },
+  "games_nonstandard_release_dates_top10": [],
+  "join_coverage": {
+    "total_sc_rows": 612265,
+    "matched_rows": 578547.0,
+    "row_coverage_pct": 94.49,
+    "total_sc_keys": 6729,
+    "matched_keys": 6375,
+    "key_coverage_pct": 94.74
+  },
+  "top_unmatched_appids": [
+    [
+      "24840",
+      "Medal of Honor: Airborne",
+      159
+    ],
+    [
+      "13240",
+      "Unreal Tournament: Game of the Year Edition",
+      159
+    ],
+    [
+      "70210",
+      "Governor of Poker 2 - Premium Edition",
+      159
+    ],
+    [
+      "24960",
+      "Battlefield: Bad Company\u2122 2",
+      159
+    ],
+    [
+      "12100",
+      "Grand Theft Auto III",
+      159
+    ],
+    [
+      "12110",
+      "Grand Theft Auto: Vice City",
+      159
+    ],
+    [
+      "24870",
+      "Need for Speed: Shift",
+      159
+    ],
+    [
+      "24740",
+      "Burnout Paradise: The Ultimate Box",
+      159
+    ],
+    [
+      "34270",
+      "SEGA Mega Drive and Genesis Classics",
+      159
+    ],
+    [
+      "24980",
+      "Mass Effect 2 (2010 Edition)",
+      159
+    ]
+  ]
+}

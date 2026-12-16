@@ -1,0 +1,18 @@
+{
+  "ingested_at_utc": "2026-12-16T20:39:47.886143+00:00",
+  "bronze_policy": "Immutable raw snapshot. Downstream jobs read only; never overwrite.",
+  "files": {
+    "steamcharts": {
+      "file": "steamcharts.csv",
+      "status": "existing_immutable",
+      "size_bytes": 37887109,
+      "sha256": "07668e0ab970099a28cd83fea2ab34813867e209f255c6b156b3e28aeb3483cb"
+    },
+    "games": {
+      "file": "games.csv",
+      "status": "existing_immutable",
+      "size_bytes": 534404091,
+      "sha256": "b1e863f73ed8ee8380811b785128f27ce19e139ac7583da8d014800e36546d44"
+    }
+  }
+}

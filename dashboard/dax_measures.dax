@@ -1,0 +1,138 @@
+// =============================================================================
+// Power BI Semantic Layer (DAX Measures) — Steam Player Activity Star Schema
+// Model: fact_monthly_players (1:* from dim_date, dim_game, dim_genre, dim_price_tier)
+// Rule: Always compute ratios as DIVIDE(SUM(...), SUM(...)) — never AVG of ratios.
+// =============================================================================
+
+// --- 1. CORE PLAYER ACTIVITY KPIs (Semi-Additive Safe) -----------------------
+
+// Sum of avg concurrent players across selected games for a given month.
+// When multiple months are selected, prefer [Avg Monthly Concurrent Base] below.
+Total Monthly Player-Months =
+SUM ( fact_monthly_players[avg_players] )
+
+// Semi-additive safe KPI: average concurrent player base per month across
+// whatever time window (month, quarter, year) is selected in the slicer.
+Avg Monthly Concurrent Players =
+AVERAGEX (
+    VALUES ( dim_date[date_key] ),
+    CALCULATE ( SUM ( fact_monthly_players[avg_players] ) )
+)
+
+// Highest single-game peak concurrent players observed in the filter context.
+Max Single-Game Peak =
+MAX ( fact_monthly_players[peak_players] )
+
+// Sum of monthly peak concurrent players (use for single-month snapshots).
+Sum of Monthly Peaks =
+SUM ( fact_monthly_players[peak_players] )
+
+// Distinct active games with >0 avg players in the filter context.
+Active Tracked Games =
+DISTINCTCOUNT ( fact_monthly_players[game_key] )
+
+// Average concurrent players per active game (ratio of sums).
+Avg Players per Active Game =
+DIVIDE (
+    [Avg Monthly Concurrent Players],
+    [Active Tracked Games]
+)
+
+// --- 2. TIME-INTELLIGENCE & BENCHMARK COMPARISONS ----------------------------
+
+Avg Concurrent Players (Prior Year) =
+CALCULATE (
+    [Avg Monthly Concurrent Players],
+    SAMEPERIODLASTYEAR ( dim_date[activity_month] )
+)
+
+YoY Player Growth % =
+VAR CurrentVal = [Avg Monthly Concurrent Players]
+VAR PriorVal   = [Avg Concurrent Players (Prior Year)]
+RETURN
+    DIVIDE ( CurrentVal - PriorVal, PriorVal )
+
+// --- 3. MONETISATION, CATALOG & QUALITY SHARES -------------------------------
+
+Free-to-Play Player Share % =
+DIVIDE (
+    CALCULATE (
+        [Avg Monthly Concurrent Players],
+        dim_price_tier[price_tier] = "Free-to-Play ($0)"
+    ),
+    [Avg Monthly Concurrent Players]
+)
+
+Paid Games Player Share % =
+1 - [Free-to-Play Player Share %]
+
+// Weighted Positive Review Rate (SUM / SUM — never AVERAGE of game ratings!)
+Weighted Positive Review % =
+DIVIDE (
+    SUM ( dim_game[positive_reviews] ),
+    SUM ( dim_game[total_reviews] )
+)
+
+// Share of tracked player-months matched to the live Steam Store Catalog
+// (remaining % represents legacy/delisted games preserved via LEFT JOIN).
+Catalog Matched Share % =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( fact_monthly_players ),
+        dim_game[catalog_status] = "Matched in Store Catalog"
+    ),
+    COUNTROWS ( fact_monthly_players )
+)
+
+// --- 4. POST-LAUNCH RETENTION (PUBLISHER DECISION KPI) -----------------------
+
+Launch Month Avg Players (M0) =
+CALCULATE (
+    SUM ( fact_monthly_players[avg_players] ),
+    fact_monthly_players[months_since_release] = 0
+)
+
+Month-12 Avg Players (M12) =
+CALCULATE (
+    SUM ( fact_monthly_players[avg_players] ),
+    fact_monthly_players[months_since_release] = 12
+)
+
+// Cohort 12-Month Player Retention Ratio (SUM M12 / SUM M0)
+12-Month Retention Ratio % =
+DIVIDE ( [Month-12 Avg Players (M12)], [Launch Month Avg Players (M0)] )
+
+// --- 5. DATA QUALITY & PIPELINE AUDIT KPIs (TRUST LAYER) ---------------------
+
+Audit Bronze SteamCharts Rows =
+CALCULATE (
+    SUM ( data_quality_report[row_count] ),
+    data_quality_report[dataset] = "steamcharts",
+    data_quality_report[metric] = "rows_in_bronze"
+)
+
+Audit Silver SteamCharts Rows =
+CALCULATE (
+    SUM ( data_quality_report[row_count] ),
+    data_quality_report[dataset] = "steamcharts",
+    data_quality_report[metric] = "rows_passed_silver"
+)
+
+Audit Quarantined SteamCharts Rows =
+CALCULATE (
+    SUM ( data_quality_report[row_count] ),
+    data_quality_report[dataset] = "steamcharts",
+    data_quality_report[metric] = "rows_quarantined"
+)
+
+Audit SteamCharts Pass Rate % =
+DIVIDE ( [Audit Silver SteamCharts Rows], [Audit Bronze SteamCharts Rows] )
+
+Audit Reconciliation Status =
+VAR FailedChecks =
+    CALCULATE (
+        COUNTROWS ( gold_reconciliation_audit ),
+        gold_reconciliation_audit[passed] = FALSE ()
+    )
+RETURN
+    IF ( COALESCE ( FailedChecks, 0 ) = 0, "PASS (100% Reconciled)", "FAIL - Check Pipeline" )
